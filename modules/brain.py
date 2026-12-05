@@ -76,7 +76,7 @@ class ContentBrain:
         print(f"🎯 Selected Topic: {topic}")
         return topic
 
-    def generate_script(self, topic, lang="pt-BR"):
+    def generate_script(self, topic, lang="hi-IN"):
         """
         Generates a structured JSON script with visual cues.
         """
