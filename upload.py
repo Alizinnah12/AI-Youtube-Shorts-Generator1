@@ -266,7 +266,7 @@ def main():
         print(f"  📤 UPLOAD {i}/{len(videos_to_process)}: {video}")
         print(f"{'═' * 60}")
 
-        lang_code = meta.get('language') or 'pt-BR'
+        lang_code = meta.get('language') or 'en-US'
         try:
             response = upload_video(
                 youtube=youtube,
