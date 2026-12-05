@@ -23,7 +23,7 @@ on:
       upload:
         description: "Upload the result to YouTube"
         required: false
-        default: false
+        default: true
         type: boolean
       privacy:
         description: "Privacy status for uploads"
