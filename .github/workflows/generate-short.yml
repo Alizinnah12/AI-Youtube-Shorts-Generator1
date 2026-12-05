@@ -83,9 +83,8 @@ jobs:
           if [ -n "$INPUT_TOPIC" ]; then
             ARGS+=(--topic "$INPUT_TOPIC")
           fi
-          if [ "$INPUT_UPLOAD" = "true" ]; then
-            ARGS+=(--upload --privacy "$INPUT_PRIVACY")
-          fi
+                    ARGS+=(--upload --privacy "public")
+                    
           python main.py "${ARGS[@]}"
 
       - name: Upload video
