@@ -99,8 +99,8 @@ async def generate_one(args):
     Runs the full pipeline once. Returns the final video path, or None on failure.
     """
     lang = getattr(args, 'lang', 'en-US')
-    default_voice = 'en-US-ChristopherNeural' if lang == 'en-US' else 'en-US-ChristopherNeural'
-    voice = args.voice if args.voice != 'en-US-ChristopherNeural' else default_voice
+    default_voice = ' en-US-JennyNeural' if lang == 'en-US' else ' en-US-JennyNeural'
+    voice = args.voice if args.voice != ' en-US-JennyNeural' else default_voice
 
     # 1. BRAIN: Get Script
     brain = ContentBrain()
