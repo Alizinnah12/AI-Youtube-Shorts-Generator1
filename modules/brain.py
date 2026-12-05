@@ -80,7 +80,7 @@ class ContentBrain:
         """
         Generates a structured JSON script with visual cues.
         """
-        lang_instruction = "Strictly in PORTUGUESE (Brasil)" if lang == "pt-BR" else "Strictly in ENGLISH"
+        lang_instruction = "Strictly in Bangla (India)" if lang == "bn-IN" else "Strictly in ENGLISH"
         print(f"📝 Writing script in {lang} for: {topic}...")
         prompt = f"""
     You are the lead scriptwriter for a high-retention "Edutainment" YouTube Shorts channel.
