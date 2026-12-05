@@ -18,7 +18,7 @@ on:
       voice:
         description: "edge-tts voice"
         required: false
-        default: "en-US-AvaNeural"
+        default: "en-US-ChristopherNeural"
         type: string
       upload:
         description: "Upload the result to YouTube"
