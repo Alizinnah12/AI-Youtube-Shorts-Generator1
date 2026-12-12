@@ -18,7 +18,7 @@ on:
       voice:
         description: "edge-tts voice"
         required: false
-        default: " en-US-JennyNeural"
+        default: "hi-IN-SwaraNeural"
         type: string
       upload:
         description: "Upload the result to YouTube"
@@ -72,7 +72,7 @@ jobs:
           # containing shell metacharacters cannot break out of the command.
           INPUT_TOPIC: ${{ inputs.topic }}
           INPUT_RUNS: ${{ inputs.runs || '1' }}
-          INPUT_VOICE: ${{ inputs.voice || ' en-US-JennyNeural' }}
+          INPUT_VOICE: ${{ inputs.voice || 'hi-IN-SwaraNeural' }}
           INPUT_UPLOAD: ${{ inputs.upload }}
           INPUT_PRIVACY: ${{ inputs.privacy || 'private' }}
           YOUTUBE_CLIENT_ID: ${{ secrets.YOUTUBE_CLIENT_ID }}
